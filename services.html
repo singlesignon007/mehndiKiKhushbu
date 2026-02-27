@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Mehndi Ki Khushbu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .inner-page-header {
+            padding-top: calc(var(--header-height) + 60px);
+            padding-bottom: 60px;
+            background-color: var(--color-bg-alt);
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background-color: var(--color-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: transform var(--transition-normal);
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .service-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .service-content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .service-title {
+            color: var(--color-primary);
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-family: var(--font-heading);
+        }
+
+        .service-desc {
+            color: var(--color-text-light);
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+
+        .service-price {
+            font-size: 20px;
+            color: var(--color-secondary);
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .service-features li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: var(--color-text);
+        }
+
+        .service-features li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--color-secondary);
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                Mehndi Ki <span>Khushbu</span>
+            </a>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="videos.html">YouTube</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="inner-page-header">
+        <div class="container animate-on-scroll">
+            <h1 class="section-title">Our Premium Services</h1>
+            <p style="max-width: 600px; margin: 20px auto 0; color: var(--color-text-light);">Choose from our range of
+                bespoke henna packages tailored for your unforgettable events.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="services-grid">
+
+                <!-- Bridal Package -->
+                <div class="service-card animate-on-scroll hover-glow">
+                    <img src="images/bridal_mehndi_1772016141203.png" alt="Bridal Mehndi" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Royal Bridal Package</h3>
+                        <p class="service-desc">Intricate, full-hand and leg coverage mapping out love stories and
+                            traditional motifs.</p>
+                        <span class="service-price">Starting from $150</span>
+
+                        <ul class="service-features">
+                            <li>Both arms to elbows</li>
+                            <li>Both feet to calves</li>
+                            <li>Customization of figures/names</li>
+                            <li>Pre-event consultation</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary" style="width: 100%;">Book Bridal Form</a>
+                    </div>
+                </div>
+
+                <!-- Eid Special -->
+                <div class="service-card animate-on-scroll hover-glow" style="animation-delay: 0.2s;">
+                    <img src="images/mehndi_slider2_1772017353486.png" alt="Eid Mehndi" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Festive & Eid Specials</h3>
+                        <p class="service-desc">Elegant and swift application for festive gatherings to make your
+                            celebrations vibrant.</p>
+                        <span class="service-price">Starting from $35</span>
+
+                        <ul class="service-features">
+                            <li>Palms (both hands)</li>
+                            <li>Traditional floral mandalas</li>
+                            <li>Fast application</li>
+                            <li>Group booking discount</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Enquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Modern Party -->
+                <div class="service-card animate-on-scroll hover-glow" style="animation-delay: 0.4s;">
+                    <img src="images/mehndi_slider1_1772017320580.png" alt="Party Mehndi" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Modern Party Vines</h3>
+                        <p class="service-desc">Minimalist, geometric or floral trails perfect for guests and modern
+                            aesthetic lovers.</p>
+                        <span class="service-price">Starting from $25</span>
+
+                        <ul class="service-features">
+                            <li>Single side or strip designs</li>
+                            <li>Minimalist & modern chic</li>
+                            <li>Ideal for guests & bridesmaids</li>
+                            <li>Quick-dry organic henna</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline" style="width: 100%;">Enquire Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 class="footer-logo">Mehndi Ki <span>Khushbu</span></h3>
+                    <p class="footer-text">Premium henna artistry for your special moments. With a community of over 1
+                        Million lovers of art, we bring tradition to the modern era.</p>
+                    <div class="social-icons">
+                        <a href="https://www.youtube.com/@MehndiKiKhushbu" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://share.google/8nifnsufXzD9eTUDA" target="_blank"
+                            aria-label="Google My Business"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About the Artist</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Design Portfolio</a></li>
+                        <li><a href="videos.html">YouTube Tutorials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="gallery.html?cat=bridal">Bridal Mehndi</a></li>
+                        <li><a href="gallery.html?cat=eid">Eid Special</a></li>
+                        <li><a href="gallery.html?cat=party">Party Designs</a></li>
+                        <li><a href="gallery.html?cat=modern">Modern Minimalist</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mehndi Ki Khushbu. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

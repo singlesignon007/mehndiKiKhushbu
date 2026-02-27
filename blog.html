@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Mehndi Ki Khushbu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .inner-page-header {
+            padding-top: calc(var(--header-height) + 60px);
+            padding-bottom: 60px;
+            background-color: var(--color-bg-alt);
+            text-align: center;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .blog-card {
+            background-color: var(--color-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform var(--transition-normal);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-meta {
+            font-size: 14px;
+            color: var(--color-secondary);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .blog-title {
+            color: var(--color-primary);
+            font-size: 22px;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .blog-excerpt {
+            color: var(--color-text-light);
+            margin-bottom: 20px;
+            font-size: 15px;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .read-more {
+            color: var(--color-primary);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: color var(--transition-fast);
+        }
+
+        .read-more:hover {
+            color: var(--color-secondary);
+        }
+
+        .read-more i {
+            font-size: 12px;
+            transition: transform var(--transition-fast);
+        }
+
+        .read-more:hover i {
+            transform: translateX(3px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                Mehndi Ki <span>Khushbu</span>
+            </a>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="videos.html">YouTube</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="inner-page-header">
+        <div class="container animate-on-scroll">
+            <h1 class="section-title">The Artist's Journal</h1>
+            <p style="max-width: 600px; margin: 20px auto 0; color: var(--color-text-light);">Insights, tips, and trends
+                from the world of modern and traditional henna artistry.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid">
+
+                <!-- Blog Post 1 -->
+                <div class="blog-card animate-on-scroll hover-glow">
+                    <img src="images/bridal_mehndi_1772016141203.png" alt="Bridal Trends" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">Trends • Feb 24, 2026</div>
+                        <h3 class="blog-title">Top 5 Bridal Mehndi Trends for 2026</h3>
+                        <p class="blog-excerpt">From reverse negative space to detailed portrait mehndi, explore what
+                            brides are asking for this wedding season.</p>
+                        <a href="blog.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="blog-card animate-on-scroll hover-glow" style="animation-delay: 0.2s;">
+                    <img src="images/mehndi_slider3_1772017386917.png" alt="Henna Stain Guide" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">Tips • Jan 15, 2026</div>
+                        <h3 class="blog-title">The Ultimate Guide to a Dark Henna Stain</h3>
+                        <p class="blog-excerpt">Discover the ancient secrets and modern aftercare tricks to achieve the
+                            deepest mahogany henna stain.</p>
+                        <a href="blog.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="blog-card animate-on-scroll hover-glow" style="animation-delay: 0.4s;">
+                    <img src="images/mehndi_slider1_1772017320580.png" alt="Minimalist Designs" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">Inspiration • Dec 10, 2025</div>
+                        <h3 class="blog-title">Embracing Minimalist Henna Vibes</h3>
+                        <p class="blog-excerpt">Sometimes, less is more. How minimalist geometric and vine patterns are
+                            taking over modern party scenes.</p>
+                        <a href="blog.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 4 -->
+                <div class="blog-card animate-on-scroll hover-glow" style="animation-delay: 0.6s;">
+                    <img src="images/mehndi_slider2_1772017353486.png" alt="Organic Henna" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">Care • Nov 05, 2025</div>
+                        <h3 class="blog-title">Why Organic Henna is the Only Choice</h3>
+                        <p class="blog-excerpt">Uncover the dangers of chemical 'black' henna and why our 100% natural,
+                            organic paste is safe and stunning.</p>
+                        <a href="blog.html" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 class="footer-logo">Mehndi Ki <span>Khushbu</span></h3>
+                    <p class="footer-text">Premium henna artistry for your special moments. With a community of over 1
+                        Million lovers of art, we bring tradition to the modern era.</p>
+                    <div class="social-icons">
+                        <a href="https://www.youtube.com/@MehndiKiKhushbu" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://share.google/8nifnsufXzD9eTUDA" target="_blank"
+                            aria-label="Google My Business"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About the Artist</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Design Portfolio</a></li>
+                        <li><a href="videos.html">YouTube Tutorials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="gallery.html?cat=bridal">Bridal Mehndi</a></li>
+                        <li><a href="gallery.html?cat=eid">Eid Special</a></li>
+                        <li><a href="gallery.html?cat=party">Party Designs</a></li>
+                        <li><a href="gallery.html?cat=modern">Modern Minimalist</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mehndi Ki Khushbu. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
